@@ -8,6 +8,7 @@ This page records all the teams and their responsible repositories, lists member
   * [`Perl Devs`](#perl-devs)
   * [`Python Devs`](#python-devs)
 * [`Devs/Packagers`](#devspackagers)
+* [`Plumbers`](#plumbers)
 
 ## `Devs`
 
@@ -76,3 +77,7 @@ Notes on permissions and responsibilities:
   * Have the *Admin* permission on all staging repositories.
   * Also belong to `Devs/Packagers` and at least one of the packaging teams with the "Team Maintainer" permission to manage the team members
 * Members of other teams have the *Write* permission on their responsible staging repositories.
+
+## `Plumbers`
+
+The members are with Owner role.
