@@ -15,7 +15,7 @@ This page records all the teams and their responsible repositories, lists member
 Teams | Responsible repositories
 --- | ---
 `Bash *` | [pipes.sh](https://github.com/pipeseroni/pipes.sh), [pipesX.sh](https://github.com/pipeseroni/pipesX.sh), and [weave.sh](https://github.com/pipeseroni/weave.sh)
-`C *` | [Snakes](https://github.com/pipeseroni/Snakes)
+`C *` | [pipes.c](https://github.com/pipeseroni/pipes.c)
 `Perl *` | [snakes.pl](https://github.com/pipeseroni/snakes.pl)
 `Python *` | [maze.py](https://github.com/pipeseroni/maze.py)
 
