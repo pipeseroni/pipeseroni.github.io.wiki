@@ -80,4 +80,7 @@ Notes on permissions and responsibilities:
 
 ## `Plumbers`
 
-The members are with Owner role.
+The members are with Owner role.  Current members include:
+
+* @Foggalong
+* @livibetter (interim)
