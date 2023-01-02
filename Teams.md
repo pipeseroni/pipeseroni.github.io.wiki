@@ -19,7 +19,7 @@ The members are the organization owners, their responsibilities include:
 
 Current members are:
 
-* @Foggalong
+* NA
 
 
 ## `Devs`
